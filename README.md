@@ -1,6 +1,6 @@
 # Privacy Policy for Muralens
 
-**Last Updated: December 19, 2026**
+**Last Updated: December 27, 2026**
 
 This Privacy Policy describes how the **Muralens** mobile application, developed by **Diego de Souza Castro**, collects, uses, and protects your information. Muralens shows a drawing, a color, a pattern or pictures on a wall, and helps you trace an image on paper.
 
@@ -44,6 +44,7 @@ When usage data is turned on, we use **Google Analytics for Firebase** to unders
 - App opens and sessions
 - The tool opened (drawing, paper, color, pattern or pictures), and whether a project was saved or a photo, video or PDF was made or shared
 - Whether the subscription screen was seen and the result of a purchase attempt
+- Whether the app asked for a store rating, or you opened the rating or feedback option
 - An app identifier, device model, system version, language, and approximate location (such as country or city) estimated from the internet address
 
 Usage data **never includes** your pictures, videos, names, measurements, prices, notes or any text you type. We **do not** use the advertising identifier.
